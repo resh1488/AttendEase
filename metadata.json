@@ -1,0 +1,6 @@
+{
+  "name": "AttendEase – Smart Attendance Calculator",
+  "description": "A smart attendance calculator for college students to track attendance percentage and plan 75% and 85% attendance targets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
